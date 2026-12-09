@@ -12,7 +12,7 @@
 
 ## 关于我
 
-- 🔭 正在折腾：AnchorDev；嵌入式开发（为 RoboMaster 适配遥控器）;数学建模
+- 🔭 正在折腾：AnchorDev；嵌入式开发; 数学建模
 - 🧩 能力：全栈开发（TypeScript / JavaScript / React / Vue / React Native / Golang / PHP / C++）
 - 🚀 正在探索：Java、Kotlin
 
